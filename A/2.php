@@ -18,3 +18,6 @@ foreach ($velos as $velo) {
 
 echo $plusCher["modele"];
 ?>
+
+
+//vallideeeeee
